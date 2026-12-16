@@ -1,0 +1,1827 @@
+{
+ "reviewedAt": "2026-12-16",
+ "method": "Estimación propia (método v4 adaptado): media de precios leídos a mano en las tiendas online de Kroger y Aldi (y 7 de Walmart) el 16/12/2026, con índice por cadena y pasillo ponderado por listas de la compra simuladas. Walmart y los ingredientes sin dato son aproximados.",
+ "packs": [
+  {
+   "ingredientId": "aceite",
+   "name": "Olive oil",
+   "packSize": 750,
+   "packLabel": "25.5 fl oz bottle"
+  },
+  {
+   "ingredientId": "aceitunas",
+   "name": "Pitted olives",
+   "packSize": 170,
+   "packLabel": "6 oz can (drained)"
+  },
+  {
+   "ingredientId": "aguacate",
+   "name": "Avocado",
+   "packSize": 1,
+   "packLabel": "1 each"
+  },
+  {
+   "ingredientId": "ajo",
+   "name": "Garlic",
+   "packSize": 150,
+   "packLabel": "3-bulb pack"
+  },
+  {
+   "ingredientId": "ajo_polvo",
+   "name": "Garlic powder",
+   "packSize": 96,
+   "packLabel": "3.4 oz jar"
+  },
+  {
+   "ingredientId": "almendras",
+   "name": "Almonds",
+   "packSize": 454,
+   "packLabel": "16 oz bag"
+  },
+  {
+   "ingredientId": "alubias",
+   "name": "Canned cannellini beans",
+   "packSize": 250,
+   "packLabel": "15.5 oz can (drained)"
+  },
+  {
+   "ingredientId": "alubias_negras",
+   "name": "Canned black beans",
+   "packSize": 250,
+   "packLabel": "15 oz can (drained)"
+  },
+  {
+   "ingredientId": "alubias_pintas",
+   "name": "Canned pinto beans",
+   "packSize": 250,
+   "packLabel": "15 oz can (drained)"
+  },
+  {
+   "ingredientId": "alubias_rojas",
+   "name": "Canned kidney beans",
+   "packSize": 250,
+   "packLabel": "15.5 oz can (drained)"
+  },
+  {
+   "ingredientId": "apio",
+   "name": "Celery",
+   "packSize": 450,
+   "packLabel": "1 bunch (about 1 lb)"
+  },
+  {
+   "ingredientId": "arandanos",
+   "name": "Blueberries",
+   "packSize": 170,
+   "packLabel": "6 oz container"
+  },
+  {
+   "ingredientId": "arroz",
+   "name": "Long-grain white rice",
+   "packSize": 907,
+   "packLabel": "2 lb bag"
+  },
+  {
+   "ingredientId": "arroz_integral",
+   "name": "Brown rice",
+   "packSize": 907,
+   "packLabel": "2 lb bag"
+  },
+  {
+   "ingredientId": "atun",
+   "name": "Canned tuna in oil",
+   "packSize": 255,
+   "packLabel": "3-pack 5 oz cans (drained)"
+  },
+  {
+   "ingredientId": "azafran",
+   "name": "Saffron",
+   "packSize": 0.4,
+   "packLabel": "0.4 g jar"
+  },
+  {
+   "ingredientId": "bacon",
+   "name": "Bacon",
+   "packSize": 340,
+   "packLabel": "12 oz package"
+  },
+  {
+   "ingredientId": "bebida_avena",
+   "name": "Oat milk",
+   "packSize": 1890,
+   "packLabel": "64 fl oz carton"
+  },
+  {
+   "ingredientId": "bebida_soja",
+   "name": "Unsweetened soy milk",
+   "packSize": 1890,
+   "packLabel": "64 fl oz carton"
+  },
+  {
+   "ingredientId": "berenjena",
+   "name": "Eggplant",
+   "packSize": 500,
+   "packLabel": "1 each (about 1 lb)"
+  },
+  {
+   "ingredientId": "boniato",
+   "name": "Sweet potatoes",
+   "packSize": 1360,
+   "packLabel": "3 lb bag"
+  },
+  {
+   "ingredientId": "brocoli",
+   "name": "Broccoli",
+   "packSize": 340,
+   "packLabel": "12 oz crowns"
+  },
+  {
+   "ingredientId": "cacahuetes",
+   "name": "Dry-roasted peanuts",
+   "packSize": 454,
+   "packLabel": "16 oz jar"
+  },
+  {
+   "ingredientId": "cacao_puro",
+   "name": "Unsweetened cocoa powder",
+   "packSize": 226,
+   "packLabel": "8 oz can"
+  },
+  {
+   "ingredientId": "calabacin",
+   "name": "Zucchini",
+   "packSize": 454,
+   "packLabel": "about 1 lb"
+  },
+  {
+   "ingredientId": "calabaza",
+   "name": "Butternut squash, cubed",
+   "packSize": 567,
+   "packLabel": "20 oz cubed package"
+  },
+  {
+   "ingredientId": "caldo_pescado",
+   "name": "Seafood stock",
+   "packSize": 946,
+   "packLabel": "32 fl oz carton"
+  },
+  {
+   "ingredientId": "caldo_pollo",
+   "name": "Chicken broth",
+   "packSize": 946,
+   "packLabel": "32 fl oz carton"
+  },
+  {
+   "ingredientId": "caldo_verduras",
+   "name": "Vegetable broth",
+   "packSize": 946,
+   "packLabel": "32 fl oz carton"
+  },
+  {
+   "ingredientId": "canela",
+   "name": "Ground cinnamon",
+   "packSize": 68,
+   "packLabel": "2.4 oz jar"
+  },
+  {
+   "ingredientId": "carne_picada_vacuno",
+   "name": "Ground beef (85/15)",
+   "packSize": 454,
+   "packLabel": "1 lb package"
+  },
+  {
+   "ingredientId": "cebolla",
+   "name": "Yellow onion",
+   "packSize": 1360,
+   "packLabel": "3 lb bag"
+  },
+  {
+   "ingredientId": "cebolleta",
+   "name": "Green onions",
+   "packSize": 100,
+   "packLabel": "1 bunch"
+  },
+  {
+   "ingredientId": "champinones",
+   "name": "Sliced mushrooms",
+   "packSize": 227,
+   "packLabel": "8 oz package"
+  },
+  {
+   "ingredientId": "cheddar",
+   "name": "Shredded cheddar",
+   "packSize": 226,
+   "packLabel": "8 oz bag"
+  },
+  {
+   "ingredientId": "chile_polvo",
+   "name": "Chili powder",
+   "packSize": 70,
+   "packLabel": "2.5 oz jar"
+  },
+  {
+   "ingredientId": "chorizo",
+   "name": "Spanish chorizo",
+   "packSize": 255,
+   "packLabel": "9 oz Spanish chorizo"
+  },
+  {
+   "ingredientId": "cilantro",
+   "name": "Fresh cilantro",
+   "packSize": 60,
+   "packLabel": "1 bunch"
+  },
+  {
+   "ingredientId": "col_rizada",
+   "name": "Kale",
+   "packSize": 283,
+   "packLabel": "10 oz bag"
+  },
+  {
+   "ingredientId": "coliflor",
+   "name": "Cauliflower",
+   "packSize": 600,
+   "packLabel": "1 head"
+  },
+  {
+   "ingredientId": "comino",
+   "name": "Ground cumin",
+   "packSize": 57,
+   "packLabel": "2 oz jar"
+  },
+  {
+   "ingredientId": "contramuslos_pollo",
+   "name": "Boneless skinless chicken thighs",
+   "packSize": 1360,
+   "packLabel": "3 lb family pack"
+  },
+  {
+   "ingredientId": "copos_avena",
+   "name": "Old-fashioned rolled oats",
+   "packSize": 1190,
+   "packLabel": "42 oz canister"
+  },
+  {
+   "ingredientId": "crema_cacahuete",
+   "name": "Natural peanut butter",
+   "packSize": 454,
+   "packLabel": "16 oz jar"
+  },
+  {
+   "ingredientId": "curry",
+   "name": "Curry powder",
+   "packSize": 48,
+   "packLabel": "1.7 oz jar"
+  },
+  {
+   "ingredientId": "cuscus",
+   "name": "Couscous",
+   "packSize": 283,
+   "packLabel": "10 oz box"
+  },
+  {
+   "ingredientId": "ensalada_mezcla",
+   "name": "Spring mix salad",
+   "packSize": 142,
+   "packLabel": "5 oz clamshell"
+  },
+  {
+   "ingredientId": "espaguetis",
+   "name": "Spaghetti",
+   "packSize": 454,
+   "packLabel": "1 lb box"
+  },
+  {
+   "ingredientId": "esparragos",
+   "name": "Asparagus",
+   "packSize": 454,
+   "packLabel": "1 lb bunch"
+  },
+  {
+   "ingredientId": "espinacas",
+   "name": "Baby spinach",
+   "packSize": 142,
+   "packLabel": "5 oz clamshell"
+  },
+  {
+   "ingredientId": "fideos",
+   "name": "Fideo pasta",
+   "packSize": 198,
+   "packLabel": "7 oz bag"
+  },
+  {
+   "ingredientId": "fideos_arroz",
+   "name": "Rice noodles",
+   "packSize": 397,
+   "packLabel": "14 oz package"
+  },
+  {
+   "ingredientId": "filete_ternera",
+   "name": "Beef sirloin steak",
+   "packSize": 454,
+   "packLabel": "1 lb sirloin"
+  },
+  {
+   "ingredientId": "fresas",
+   "name": "Strawberries",
+   "packSize": 454,
+   "packLabel": "1 lb container"
+  },
+  {
+   "ingredientId": "frutos_rojos",
+   "name": "Frozen mixed berries",
+   "packSize": 1360,
+   "packLabel": "48 oz frozen bag"
+  },
+  {
+   "ingredientId": "gambas",
+   "name": "Frozen peeled shrimp",
+   "packSize": 907,
+   "packLabel": "2 lb frozen bag"
+  },
+  {
+   "ingredientId": "garbanzos",
+   "name": "Canned chickpeas",
+   "packSize": 250,
+   "packLabel": "15.5 oz can (drained)"
+  },
+  {
+   "ingredientId": "guindilla",
+   "name": "Red pepper flakes",
+   "packSize": 42,
+   "packLabel": "1.5 oz jar"
+  },
+  {
+   "ingredientId": "guisantes",
+   "name": "Frozen peas",
+   "packSize": 340,
+   "packLabel": "12 oz frozen bag"
+  },
+  {
+   "ingredientId": "harina",
+   "name": "All-purpose flour",
+   "packSize": 2270,
+   "packLabel": "5 lb bag"
+  },
+  {
+   "ingredientId": "hierbas_provenzales",
+   "name": "Italian seasoning",
+   "packSize": 21,
+   "packLabel": "0.75 oz jar"
+  },
+  {
+   "ingredientId": "hojaldre",
+   "name": "Puff pastry",
+   "packSize": 490,
+   "packLabel": "17.3 oz box (2 sheets)"
+  },
+  {
+   "ingredientId": "huevos",
+   "name": "Eggs",
+   "packSize": 12,
+   "packLabel": "1 dozen large"
+  },
+  {
+   "ingredientId": "jalapeno",
+   "name": "Jalapeño",
+   "packSize": 70,
+   "packLabel": "1 each"
+  },
+  {
+   "ingredientId": "jamon_cocido",
+   "name": "Sliced deli ham",
+   "packSize": 255,
+   "packLabel": "9 oz package"
+  },
+  {
+   "ingredientId": "jamon_taquitos",
+   "name": "Diced ham",
+   "packSize": 227,
+   "packLabel": "8 oz diced ham"
+  },
+  {
+   "ingredientId": "judias_verdes",
+   "name": "Green beans",
+   "packSize": 340,
+   "packLabel": "12 oz bag"
+  },
+  {
+   "ingredientId": "ketchup",
+   "name": "Ketchup",
+   "packSize": 907,
+   "packLabel": "32 oz bottle"
+  },
+  {
+   "ingredientId": "kiwi",
+   "name": "Kiwi",
+   "packSize": 1,
+   "packLabel": "1 each"
+  },
+  {
+   "ingredientId": "langostinos",
+   "name": "Frozen raw jumbo shrimp",
+   "packSize": 907,
+   "packLabel": "2 lb frozen bag"
+  },
+  {
+   "ingredientId": "laurel",
+   "name": "Bay leaves",
+   "packSize": 5,
+   "packLabel": "0.12 oz jar"
+  },
+  {
+   "ingredientId": "leche",
+   "name": "2% milk",
+   "packSize": 3785,
+   "packLabel": "1 gallon"
+  },
+  {
+   "ingredientId": "leche_coco",
+   "name": "Coconut milk",
+   "packSize": 400,
+   "packLabel": "13.5 fl oz can"
+  },
+  {
+   "ingredientId": "lechuga",
+   "name": "Romaine lettuce",
+   "packSize": 3,
+   "packLabel": "3-pack romaine hearts"
+  },
+  {
+   "ingredientId": "lentejas",
+   "name": "Canned lentils",
+   "packSize": 250,
+   "packLabel": "15 oz can (drained)"
+  },
+  {
+   "ingredientId": "levadura_quimica",
+   "name": "Baking powder",
+   "packSize": 226,
+   "packLabel": "8.1 oz can"
+  },
+  {
+   "ingredientId": "lima",
+   "name": "Lime",
+   "packSize": 1,
+   "packLabel": "1 each"
+  },
+  {
+   "ingredientId": "limon",
+   "name": "Lemon",
+   "packSize": 1,
+   "packLabel": "1 each"
+  },
+  {
+   "ingredientId": "lomo_cerdo",
+   "name": "Boneless pork chops",
+   "packSize": 680,
+   "packLabel": "1.5 lb package"
+  },
+  {
+   "ingredientId": "macarrones",
+   "name": "Elbow macaroni",
+   "packSize": 454,
+   "packLabel": "1 lb box"
+  },
+  {
+   "ingredientId": "maiz",
+   "name": "Canned sweet corn",
+   "packSize": 250,
+   "packLabel": "15.25 oz can (drained)"
+  },
+  {
+   "ingredientId": "maiz_congelado",
+   "name": "Frozen corn",
+   "packSize": 340,
+   "packLabel": "12 oz frozen bag"
+  },
+  {
+   "ingredientId": "mandarina",
+   "name": "Clementine",
+   "packSize": 15,
+   "packLabel": "3 lb bag (about 15)"
+  },
+  {
+   "ingredientId": "mantequilla",
+   "name": "Butter",
+   "packSize": 454,
+   "packLabel": "1 lb (4 sticks)"
+  },
+  {
+   "ingredientId": "manzana",
+   "name": "Apple",
+   "packSize": 1,
+   "packLabel": "1 each"
+  },
+  {
+   "ingredientId": "masa_pizza",
+   "name": "Refrigerated pizza dough",
+   "packSize": 383,
+   "packLabel": "13.8 oz can"
+  },
+  {
+   "ingredientId": "mayonesa",
+   "name": "Mayonnaise",
+   "packSize": 887,
+   "packLabel": "30 fl oz jar"
+  },
+  {
+   "ingredientId": "merluza",
+   "name": "Frozen cod fillets",
+   "packSize": 907,
+   "packLabel": "2 lb frozen cod"
+  },
+  {
+   "ingredientId": "miel",
+   "name": "Honey",
+   "packSize": 340,
+   "packLabel": "12 oz bottle"
+  },
+  {
+   "ingredientId": "mostaza",
+   "name": "Dijon mustard",
+   "packSize": 340,
+   "packLabel": "12 oz bottle"
+  },
+  {
+   "ingredientId": "mozzarella",
+   "name": "Fresh mozzarella",
+   "packSize": 226,
+   "packLabel": "8 oz fresh ball"
+  },
+  {
+   "ingredientId": "muffin_ingles",
+   "name": "Whole wheat English muffins",
+   "packSize": 6,
+   "packLabel": "6-pack"
+  },
+  {
+   "ingredientId": "muslos_pollo",
+   "name": "Chicken drumsticks",
+   "packSize": 1360,
+   "packLabel": "3 lb family pack"
+  },
+  {
+   "ingredientId": "naranja",
+   "name": "Orange",
+   "packSize": 1,
+   "packLabel": "1 each"
+  },
+  {
+   "ingredientId": "nata_agria",
+   "name": "Sour cream",
+   "packSize": 454,
+   "packLabel": "16 oz tub"
+  },
+  {
+   "ingredientId": "nueces",
+   "name": "Walnuts",
+   "packSize": 454,
+   "packLabel": "16 oz bag"
+  },
+  {
+   "ingredientId": "nuez_moscada",
+   "name": "Ground nutmeg",
+   "packSize": 31,
+   "packLabel": "1.1 oz jar"
+  },
+  {
+   "ingredientId": "oregano",
+   "name": "Dried oregano",
+   "packSize": 21,
+   "packLabel": "0.75 oz jar"
+  },
+  {
+   "ingredientId": "pan_barra",
+   "name": "French bread loaf",
+   "packSize": 1,
+   "packLabel": "1 loaf (12 oz)"
+  },
+  {
+   "ingredientId": "pan_hamburguesa",
+   "name": "Whole wheat hamburger buns",
+   "packSize": 8,
+   "packLabel": "8-pack"
+  },
+  {
+   "ingredientId": "pan_integral",
+   "name": "Whole wheat sandwich bread",
+   "packSize": 567,
+   "packLabel": "20 oz loaf"
+  },
+  {
+   "ingredientId": "pan_pita",
+   "name": "Whole wheat pita",
+   "packSize": 6,
+   "packLabel": "6-pack"
+  },
+  {
+   "ingredientId": "pan_rallado",
+   "name": "Breadcrumbs",
+   "packSize": 425,
+   "packLabel": "15 oz canister"
+  },
+  {
+   "ingredientId": "parmesano",
+   "name": "Grated Parmesan",
+   "packSize": 227,
+   "packLabel": "8 oz container"
+  },
+  {
+   "ingredientId": "pasta_integral",
+   "name": "Whole wheat penne",
+   "packSize": 454,
+   "packLabel": "1 lb box"
+  },
+  {
+   "ingredientId": "patata",
+   "name": "Russet potatoes",
+   "packSize": 2270,
+   "packLabel": "5 lb bag"
+  },
+  {
+   "ingredientId": "pavo_picado",
+   "name": "Ground turkey (93/7)",
+   "packSize": 454,
+   "packLabel": "1 lb package"
+  },
+  {
+   "ingredientId": "pechuga_pollo",
+   "name": "Boneless skinless chicken breast",
+   "packSize": 1360,
+   "packLabel": "3 lb family pack"
+  },
+  {
+   "ingredientId": "pepino",
+   "name": "Cucumber",
+   "packSize": 300,
+   "packLabel": "1 each"
+  },
+  {
+   "ingredientId": "pera",
+   "name": "Pear",
+   "packSize": 1,
+   "packLabel": "1 each"
+  },
+  {
+   "ingredientId": "perejil",
+   "name": "Fresh parsley",
+   "packSize": 60,
+   "packLabel": "1 bunch"
+  },
+  {
+   "ingredientId": "pesto",
+   "name": "Basil pesto",
+   "packSize": 176,
+   "packLabel": "6.2 oz jar"
+  },
+  {
+   "ingredientId": "pimenton",
+   "name": "Paprika",
+   "packSize": 74,
+   "packLabel": "2.6 oz jar"
+  },
+  {
+   "ingredientId": "pimienta",
+   "name": "Ground black pepper",
+   "packSize": 85,
+   "packLabel": "3 oz jar"
+  },
+  {
+   "ingredientId": "pimiento_rojo",
+   "name": "Red bell pepper",
+   "packSize": 180,
+   "packLabel": "1 each"
+  },
+  {
+   "ingredientId": "pimiento_verde",
+   "name": "Green bell pepper",
+   "packSize": 180,
+   "packLabel": "1 each"
+  },
+  {
+   "ingredientId": "pimientos_piquillo",
+   "name": "Roasted red peppers",
+   "packSize": 340,
+   "packLabel": "12 oz jar"
+  },
+  {
+   "ingredientId": "placas_lasana",
+   "name": "Lasagna noodles",
+   "packSize": 454,
+   "packLabel": "1 lb box"
+  },
+  {
+   "ingredientId": "platano",
+   "name": "Banana",
+   "packSize": 1,
+   "packLabel": "1 each"
+  },
+  {
+   "ingredientId": "puerro",
+   "name": "Leeks",
+   "packSize": 450,
+   "packLabel": "3-pack"
+  },
+  {
+   "ingredientId": "queso_batido",
+   "name": "Nonfat cottage cheese",
+   "packSize": 680,
+   "packLabel": "24 oz tub"
+  },
+  {
+   "ingredientId": "queso_crema",
+   "name": "Cream cheese",
+   "packSize": 226,
+   "packLabel": "8 oz brick"
+  },
+  {
+   "ingredientId": "queso_feta",
+   "name": "Feta cheese",
+   "packSize": 170,
+   "packLabel": "6 oz crumbles"
+  },
+  {
+   "ingredientId": "queso_fresco",
+   "name": "Queso fresco",
+   "packSize": 283,
+   "packLabel": "10 oz round"
+  },
+  {
+   "ingredientId": "queso_rallado",
+   "name": "Shredded mozzarella",
+   "packSize": 226,
+   "packLabel": "8 oz bag"
+  },
+  {
+   "ingredientId": "queso_semicurado",
+   "name": "Monterey Jack cheese",
+   "packSize": 226,
+   "packLabel": "8 oz block"
+  },
+  {
+   "ingredientId": "quinoa",
+   "name": "Quinoa",
+   "packSize": 340,
+   "packLabel": "12 oz bag"
+  },
+  {
+   "ingredientId": "repollo",
+   "name": "Green cabbage",
+   "packSize": 900,
+   "packLabel": "1 head"
+  },
+  {
+   "ingredientId": "requeson",
+   "name": "Ricotta cheese",
+   "packSize": 425,
+   "packLabel": "15 oz tub"
+  },
+  {
+   "ingredientId": "rucula",
+   "name": "Arugula",
+   "packSize": 142,
+   "packLabel": "5 oz clamshell"
+  },
+  {
+   "ingredientId": "sal",
+   "name": "Salt",
+   "packSize": 737,
+   "packLabel": "26 oz canister"
+  },
+  {
+   "ingredientId": "salchicha_italiana",
+   "name": "Italian sausage",
+   "packSize": 538,
+   "packLabel": "19 oz package"
+  },
+  {
+   "ingredientId": "salchicha_pavo",
+   "name": "Turkey breakfast sausage",
+   "packSize": 454,
+   "packLabel": "16 oz roll"
+  },
+  {
+   "ingredientId": "salmon",
+   "name": "Salmon fillets",
+   "packSize": 454,
+   "packLabel": "1 lb fillets"
+  },
+  {
+   "ingredientId": "salmon_ahumado",
+   "name": "Smoked salmon",
+   "packSize": 113,
+   "packLabel": "4 oz package"
+  },
+  {
+   "ingredientId": "salsa_barbacoa",
+   "name": "BBQ sauce",
+   "packSize": 510,
+   "packLabel": "18 oz bottle"
+  },
+  {
+   "ingredientId": "salsa_mexicana",
+   "name": "Jarred salsa",
+   "packSize": 454,
+   "packLabel": "16 oz jar"
+  },
+  {
+   "ingredientId": "salsa_soja",
+   "name": "Soy sauce",
+   "packSize": 444,
+   "packLabel": "15 fl oz bottle"
+  },
+  {
+   "ingredientId": "semillas_chia",
+   "name": "Chia seeds",
+   "packSize": 340,
+   "packLabel": "12 oz bag"
+  },
+  {
+   "ingredientId": "sirope_arce",
+   "name": "Pure maple syrup",
+   "packSize": 355,
+   "packLabel": "12.5 fl oz bottle"
+  },
+  {
+   "ingredientId": "solomillo_cerdo",
+   "name": "Pork tenderloin",
+   "packSize": 567,
+   "packLabel": "about 1.25 lb"
+  },
+  {
+   "ingredientId": "ternera_guisar",
+   "name": "Beef stew meat",
+   "packSize": 454,
+   "packLabel": "1 lb package"
+  },
+  {
+   "ingredientId": "tilapia",
+   "name": "Frozen tilapia fillets",
+   "packSize": 907,
+   "packLabel": "2 lb frozen bag"
+  },
+  {
+   "ingredientId": "tofu",
+   "name": "Extra-firm tofu",
+   "packSize": 396,
+   "packLabel": "14 oz block"
+  },
+  {
+   "ingredientId": "tomate",
+   "name": "Tomatoes",
+   "packSize": 454,
+   "packLabel": "about 1 lb"
+  },
+  {
+   "ingredientId": "tomate_cherry",
+   "name": "Cherry tomatoes",
+   "packSize": 283,
+   "packLabel": "10 oz container"
+  },
+  {
+   "ingredientId": "tomate_concentrado",
+   "name": "Tomato paste",
+   "packSize": 170,
+   "packLabel": "6 oz can"
+  },
+  {
+   "ingredientId": "tomate_frito",
+   "name": "Marinara sauce",
+   "packSize": 680,
+   "packLabel": "24 oz jar"
+  },
+  {
+   "ingredientId": "tomate_triturado",
+   "name": "Canned crushed tomatoes",
+   "packSize": 794,
+   "packLabel": "28 oz can"
+  },
+  {
+   "ingredientId": "tortillas_maiz",
+   "name": "Corn tortillas",
+   "packSize": 30,
+   "packLabel": "30-count pack"
+  },
+  {
+   "ingredientId": "tortillas_trigo",
+   "name": "Flour tortillas",
+   "packSize": 10,
+   "packLabel": "10-count pack"
+  },
+  {
+   "ingredientId": "tortitas_arroz",
+   "name": "Rice cakes",
+   "packSize": 127,
+   "packLabel": "4.47 oz package"
+  },
+  {
+   "ingredientId": "verduras_salteado",
+   "name": "Frozen stir-fry vegetables",
+   "packSize": 680,
+   "packLabel": "24 oz frozen bag"
+  },
+  {
+   "ingredientId": "vinagre",
+   "name": "Red wine vinegar",
+   "packSize": 473,
+   "packLabel": "16 fl oz bottle"
+  },
+  {
+   "ingredientId": "yogur_griego",
+   "name": "Plain Greek yogurt cup",
+   "packSize": 6,
+   "packLabel": "32 oz tub (about 6 servings)"
+  },
+  {
+   "ingredientId": "yogur_natural",
+   "name": "Plain yogurt cup",
+   "packSize": 7,
+   "packLabel": "32 oz tub (about 7 servings)"
+  },
+  {
+   "ingredientId": "zanahoria",
+   "name": "Carrots",
+   "packSize": 907,
+   "packLabel": "2 lb bag"
+  },
+  {
+   "ingredientId": "mejillones",
+   "name": "Frozen cooked mussel meat",
+   "packSize": 454,
+   "packLabel": "1 lb frozen bag"
+  },
+  {
+   "ingredientId": "calamar",
+   "name": "Frozen squid rings",
+   "packSize": 454,
+   "packLabel": "1 lb frozen bag"
+  },
+  {
+   "ingredientId": "sepia",
+   "name": "Frozen cleaned cuttlefish",
+   "packSize": 454,
+   "packLabel": "1 lb frozen bag"
+  },
+  {
+   "ingredientId": "dorada",
+   "name": "Whole branzino",
+   "packSize": 500,
+   "packLabel": "1 each"
+  },
+  {
+   "ingredientId": "sardinas_frescas",
+   "name": "Fresh sardines",
+   "packSize": 454,
+   "packLabel": "1 lb"
+  },
+  {
+   "ingredientId": "sardinas_lata",
+   "name": "Canned sardines",
+   "packSize": 106,
+   "packLabel": "3.75 oz can"
+  },
+  {
+   "ingredientId": "caballa_lata",
+   "name": "Canned mackerel",
+   "packSize": 425,
+   "packLabel": "15 oz can"
+  },
+  {
+   "ingredientId": "bacalao",
+   "name": "Frozen pollock fillets",
+   "packSize": 907,
+   "packLabel": "2 lb frozen pollock"
+  },
+  {
+   "ingredientId": "pavo",
+   "name": "Turkey breast cutlets",
+   "packSize": 454,
+   "packLabel": "1 lb cutlets"
+  },
+  {
+   "ingredientId": "pavo_lonchas",
+   "name": "Sliced deli turkey",
+   "packSize": 255,
+   "packLabel": "9 oz package"
+  },
+  {
+   "ingredientId": "carne_picada",
+   "name": "Ground beef and pork mix",
+   "packSize": 454,
+   "packLabel": "1 lb package"
+  },
+  {
+   "ingredientId": "costillas_cerdo",
+   "name": "Pork ribs",
+   "packSize": 1360,
+   "packLabel": "about 3 lb"
+  },
+  {
+   "ingredientId": "conejo",
+   "name": "Rabbit, cut up",
+   "packSize": 1000,
+   "packLabel": "about 2.2 lb"
+  },
+  {
+   "ingredientId": "setas",
+   "name": "Mixed mushrooms",
+   "packSize": 227,
+   "packLabel": "8 oz package"
+  },
+  {
+   "ingredientId": "acelgas",
+   "name": "Swiss chard",
+   "packSize": 300,
+   "packLabel": "1 bunch"
+  },
+  {
+   "ingredientId": "remolacha",
+   "name": "Cooked beets",
+   "packSize": 250,
+   "packLabel": "8.8 oz vacuum pack"
+  },
+  {
+   "ingredientId": "alcachofas",
+   "name": "Frozen artichoke hearts",
+   "packSize": 340,
+   "packLabel": "12 oz frozen bag"
+  },
+  {
+   "ingredientId": "coles_bruselas",
+   "name": "Frozen Brussels sprouts",
+   "packSize": 340,
+   "packLabel": "12 oz frozen bag"
+  },
+  {
+   "ingredientId": "habas",
+   "name": "Frozen fava beans",
+   "packSize": 340,
+   "packLabel": "12 oz frozen bag"
+  },
+  {
+   "ingredientId": "queso_cabra",
+   "name": "Goat cheese log",
+   "packSize": 113,
+   "packLabel": "4 oz log"
+  },
+  {
+   "ingredientId": "nata",
+   "name": "Heavy cream",
+   "packSize": 473,
+   "packLabel": "16 fl oz carton"
+  },
+  {
+   "ingredientId": "mermelada",
+   "name": "Strawberry jam",
+   "packSize": 510,
+   "packLabel": "18 oz jar"
+  },
+  {
+   "ingredientId": "soja_texturizada",
+   "name": "Textured vegetable protein (TVP)",
+   "packSize": 283,
+   "packLabel": "10 oz bag"
+  },
+  {
+   "ingredientId": "pan_sin_gluten",
+   "name": "Gluten-free sandwich bread",
+   "packSize": 340,
+   "packLabel": "12 oz loaf"
+  }
+ ],
+ "stores": {
+  "walmart": {
+   "aceite": 9.5,
+   "aceitunas": 2.05,
+   "aguacate": 0.78,
+   "ajo": 1.97,
+   "ajo_polvo": 1.44,
+   "almendras": 7.54,
+   "alubias": 0.9,
+   "alubias_negras": 0.9,
+   "alubias_pintas": 0.9,
+   "alubias_rojas": 0.97,
+   "apio": 1.49,
+   "arandanos": 2.69,
+   "arroz": 1.86,
+   "arroz_integral": 1.94,
+   "atun": 3.21,
+   "azafran": 7.38,
+   "bacon": 3.56,
+   "bebida_avena": 4.12,
+   "bebida_soja": 3.28,
+   "berenjena": 1.27,
+   "boniato": 3.18,
+   "brocoli": 1.62,
+   "cacahuetes": 2.47,
+   "cacao_puro": 5.37,
+   "calabacin": 1.51,
+   "calabaza": 4.05,
+   "caldo_pescado": 3.55,
+   "caldo_pollo": 1.49,
+   "caldo_verduras": 1.66,
+   "canela": 1.41,
+   "carne_picada_vacuno": 6.91,
+   "cebolla": 2.57,
+   "cebolleta": 1.17,
+   "champinones": 2.05,
+   "cheddar": 1.99,
+   "chile_polvo": 1.11,
+   "chorizo": 5.59,
+   "cilantro": 0.97,
+   "col_rizada": 2.14,
+   "coliflor": 3.43,
+   "comino": 2.35,
+   "contramuslos_pollo": 8.07,
+   "copos_avena": 4.31,
+   "crema_cacahuete": 2.07,
+   "curry": 3.08,
+   "cuscus": 3.26,
+   "ensalada_mezcla": 2.94,
+   "espaguetis": 1.03,
+   "esparragos": 4.73,
+   "espinacas": 1.87,
+   "fideos": 0.9,
+   "fideos_arroz": 3.72,
+   "filete_ternera": 12.75,
+   "fresas": 5.05,
+   "frutos_rojos": 11.33,
+   "gambas": 15.85,
+   "garbanzos": 0.97,
+   "guindilla": 1.12,
+   "guisantes": 1.02,
+   "harina": 2.01,
+   "hierbas_provenzales": 1.07,
+   "hojaldre": 5.59,
+   "huevos": 2.03,
+   "jalapeno": 0.18,
+   "jamon_cocido": 3.92,
+   "jamon_taquitos": 3.04,
+   "judias_verdes": 1.07,
+   "ketchup": 1.78,
+   "kiwi": 0.49,
+   "langostinos": 18.72,
+   "laurel": 2.02,
+   "leche": 3.66,
+   "leche_coco": 1.95,
+   "lechuga": 3.88,
+   "lentejas": 1.31,
+   "levadura_quimica": 2.01,
+   "lima": 0.33,
+   "limon": 0.5,
+   "lomo_cerdo": 5.88,
+   "macarrones": 1.03,
+   "maiz": 0.54,
+   "maiz_congelado": 1.07,
+   "mandarina": 2.64,
+   "mantequilla": 1.95,
+   "manzana": 0.28,
+   "masa_pizza": 1.23,
+   "mayonesa": 3.13,
+   "merluza": 20.51,
+   "miel": 3.23,
+   "mostaza": 1.62,
+   "mozzarella": 3.19,
+   "muffin_ingles": 1.72,
+   "muslos_pollo": 3.21,
+   "naranja": 0.33,
+   "nata_agria": 1.72,
+   "nueces": 6.47,
+   "nuez_moscada": 1.58,
+   "oregano": 1.07,
+   "pan_barra": 1.82,
+   "pan_hamburguesa": 1.62,
+   "pan_integral": 2.11,
+   "pan_pita": 3.36,
+   "pan_rallado": 2.56,
+   "parmesano": 3.03,
+   "pasta_integral": 2.15,
+   "patata": 2.4,
+   "pavo_picado": 4.41,
+   "pechuga_pollo": 9.69,
+   "pepino": 0.83,
+   "pera": 0.43,
+   "perejil": 1.03,
+   "pesto": 2.5,
+   "pimenton": 1.14,
+   "pimienta": 3.82,
+   "pimiento_rojo": 0.98,
+   "pimiento_verde": 0.98,
+   "pimientos_piquillo": 3.13,
+   "placas_lasana": 2.29,
+   "platano": 0.13,
+   "puerro": 3.03,
+   "queso_batido": 3.19,
+   "queso_crema": 1.62,
+   "queso_feta": 3.23,
+   "queso_fresco": 3.03,
+   "queso_rallado": 1.8,
+   "queso_semicurado": 1.91,
+   "quinoa": 2.72,
+   "repollo": 2.33,
+   "requeson": 2.7,
+   "rucula": 3.04,
+   "sal": 0.97,
+   "salchicha_italiana": 3.49,
+   "salchicha_pavo": 3.55,
+   "salmon": 8.83,
+   "salmon_ahumado": 5.22,
+   "salsa_barbacoa": 1.86,
+   "salsa_mexicana": 2.7,
+   "salsa_soja": 1.82,
+   "semillas_chia": 4.21,
+   "sirope_arce": 5.74,
+   "solomillo_cerdo": 4.28,
+   "ternera_guisar": 6.86,
+   "tilapia": 9.57,
+   "tofu": 1.62,
+   "tomate": 2.15,
+   "tomate_cherry": 2.41,
+   "tomate_concentrado": 0.97,
+   "tomate_frito": 2.14,
+   "tomate_triturado": 1.86,
+   "tortillas_maiz": 2.11,
+   "tortillas_trigo": 2.11,
+   "tortitas_arroz": 3.12,
+   "verduras_salteado": 3.44,
+   "vinagre": 3.05,
+   "yogur_griego": 3.23,
+   "yogur_natural": 2.8,
+   "zanahoria": 2.11,
+   "mejillones": 6.09,
+   "calamar": 7.11,
+   "sepia": 8.13,
+   "dorada": 10.18,
+   "sardinas_frescas": 6.1,
+   "sardinas_lata": 1.54,
+   "caballa_lata": 3.54,
+   "bacalao": 7.11,
+   "pavo": 5.58,
+   "pavo_lonchas": 3.92,
+   "carne_picada": 5.58,
+   "costillas_cerdo": 11.16,
+   "conejo": 13.23,
+   "setas": 2.05,
+   "acelgas": 2.52,
+   "remolacha": 3.04,
+   "alcachofas": 3.55,
+   "coles_bruselas": 1.62,
+   "habas": 3.04,
+   "queso_cabra": 2.15,
+   "nata": 2.48,
+   "mermelada": 2.9,
+   "soja_texturizada": 4.06,
+   "pan_sin_gluten": 4.41
+  },
+  "kroger": {
+   "aceite": 9.68,
+   "aceitunas": 2.1,
+   "aguacate": 0.82,
+   "ajo": 2.28,
+   "ajo_polvo": 1.78,
+   "almendras": 8.31,
+   "alubias": 0.89,
+   "alubias_negras": 0.92,
+   "alubias_pintas": 0.92,
+   "alubias_rojas": 0.93,
+   "apio": 1.52,
+   "arandanos": 2.74,
+   "arroz": 1.82,
+   "arroz_integral": 1.91,
+   "atun": 3.2,
+   "azafran": 7.52,
+   "bacon": 3.83,
+   "bebida_avena": 4.4,
+   "bebida_soja": 2.69,
+   "berenjena": 1.34,
+   "boniato": 3.83,
+   "brocoli": 1.79,
+   "cacahuetes": 2.52,
+   "cacao_puro": 6.08,
+   "calabacin": 1.74,
+   "calabaza": 4.65,
+   "caldo_pescado": 3.53,
+   "caldo_pollo": 1.49,
+   "caldo_verduras": 1.55,
+   "canela": 1.72,
+   "carne_picada_vacuno": 8.1,
+   "cebolla": 2.95,
+   "cebolleta": 1.19,
+   "champinones": 2.28,
+   "cheddar": 2.02,
+   "chile_polvo": 1.14,
+   "chorizo": 5.97,
+   "cilantro": 0.99,
+   "col_rizada": 2.18,
+   "coliflor": 3.63,
+   "comino": 3.54,
+   "contramuslos_pollo": 9.53,
+   "copos_avena": 4.57,
+   "crema_cacahuete": 2.55,
+   "curry": 3.14,
+   "cuscus": 3.2,
+   "ensalada_mezcla": 3.11,
+   "espaguetis": 1.14,
+   "esparragos": 5.19,
+   "espinacas": 2.39,
+   "fideos": 0.88,
+   "fideos_arroz": 3.65,
+   "filete_ternera": 13.51,
+   "fresas": 5.27,
+   "frutos_rojos": 11.43,
+   "gambas": 17.72,
+   "garbanzos": 0.93,
+   "guindilla": 1.14,
+   "guisantes": 1.24,
+   "harina": 1.98,
+   "hierbas_provenzales": 1.09,
+   "hojaldre": 5.97,
+   "huevos": 2.18,
+   "jalapeno": 0.18,
+   "jamon_cocido": 4.19,
+   "jamon_taquitos": 3.25,
+   "judias_verdes": 1.23,
+   "ketchup": 1.81,
+   "kiwi": 0.56,
+   "langostinos": 20.94,
+   "laurel": 2.06,
+   "leche": 3.73,
+   "leche_coco": 1.94,
+   "lechuga": 4.45,
+   "lentejas": 1.28,
+   "levadura_quimica": 2.05,
+   "lima": 0.34,
+   "limon": 0.58,
+   "lomo_cerdo": 6.94,
+   "macarrones": 1.01,
+   "maiz": 0.54,
+   "maiz_congelado": 1.09,
+   "mandarina": 3.03,
+   "mantequilla": 2.09,
+   "manzana": 0.33,
+   "masa_pizza": 1.31,
+   "mayonesa": 3.12,
+   "merluza": 22.94,
+   "miel": 3.65,
+   "mostaza": 1.61,
+   "mozzarella": 3.41,
+   "muffin_ingles": 1.75,
+   "muslos_pollo": 3.79,
+   "naranja": 0.38,
+   "nata_agria": 1.75,
+   "nueces": 7.32,
+   "nuez_moscada": 1.61,
+   "oregano": 1.09,
+   "pan_barra": 1.94,
+   "pan_hamburguesa": 1.65,
+   "pan_integral": 2.26,
+   "pan_pita": 3.42,
+   "pan_rallado": 2.74,
+   "parmesano": 3.09,
+   "pasta_integral": 2.11,
+   "patata": 2.38,
+   "pavo_picado": 4.49,
+   "pechuga_pollo": 11.44,
+   "pepino": 0.96,
+   "pera": 0.5,
+   "perejil": 1.18,
+   "pesto": 2.49,
+   "pimenton": 1.16,
+   "pimienta": 3.89,
+   "pimiento_rojo": 1.13,
+   "pimiento_verde": 1.13,
+   "pimientos_piquillo": 3.12,
+   "placas_lasana": 2.25,
+   "platano": 0.15,
+   "puerro": 3.48,
+   "queso_batido": 3.41,
+   "queso_crema": 1.65,
+   "queso_feta": 3.45,
+   "queso_fresco": 3.24,
+   "queso_rallado": 1.92,
+   "queso_semicurado": 2.05,
+   "quinoa": 2.67,
+   "repollo": 2.67,
+   "requeson": 2.75,
+   "rucula": 3.49,
+   "sal": 0.99,
+   "salchicha_italiana": 3.55,
+   "salchicha_pavo": 3.61,
+   "salmon": 9.43,
+   "salmon_ahumado": 5.58,
+   "salsa_barbacoa": 1.89,
+   "salsa_mexicana": 2.75,
+   "salsa_soja": 1.81,
+   "semillas_chia": 4.29,
+   "sirope_arce": 5.85,
+   "solomillo_cerdo": 5.05,
+   "ternera_guisar": 8.1,
+   "tilapia": 9.75,
+   "tofu": 1.73,
+   "tomate": 2.47,
+   "tomate_cherry": 2.76,
+   "tomate_concentrado": 0.99,
+   "tomate_frito": 2.13,
+   "tomate_triturado": 1.85,
+   "tortillas_maiz": 2.15,
+   "tortillas_trigo": 2.26,
+   "tortitas_arroz": 3.53,
+   "verduras_salteado": 3.84,
+   "vinagre": 3.11,
+   "yogur_griego": 3.45,
+   "yogur_natural": 2.99,
+   "zanahoria": 2.42,
+   "mejillones": 6.81,
+   "calamar": 7.95,
+   "sepia": 9.09,
+   "dorada": 10.88,
+   "sardinas_frescas": 6.52,
+   "sardinas_lata": 1.53,
+   "caballa_lata": 3.52,
+   "bacalao": 7.95,
+   "pavo": 6.59,
+   "pavo_lonchas": 4.19,
+   "carne_picada": 6.59,
+   "costillas_cerdo": 13.18,
+   "conejo": 15.62,
+   "setas": 2.36,
+   "acelgas": 2.89,
+   "remolacha": 3.49,
+   "alcachofas": 3.97,
+   "coles_bruselas": 1.81,
+   "habas": 3.4,
+   "queso_cabra": 2.3,
+   "nata": 2.65,
+   "mermelada": 3.28,
+   "soja_texturizada": 4.59,
+   "pan_sin_gluten": 4.71
+  },
+  "aldi": {
+   "aceite": 9.68,
+   "aceitunas": 2.07,
+   "aguacate": 0.76,
+   "ajo": 1.72,
+   "ajo_polvo": 1.13,
+   "almendras": 7.29,
+   "alubias": 0.97,
+   "alubias_negras": 0.92,
+   "alubias_pintas": 0.92,
+   "alubias_rojas": 1.05,
+   "apio": 1.52,
+   "arandanos": 2.74,
+   "arroz": 2.0,
+   "arroz_integral": 2.09,
+   "atun": 3.3,
+   "azafran": 7.52,
+   "bacon": 3.39,
+   "bebida_avena": 4.0,
+   "bebida_soja": 3.93,
+   "berenjena": 1.22,
+   "boniato": 2.59,
+   "brocoli": 1.56,
+   "cacahuetes": 2.52,
+   "cacao_puro": 5.15,
+   "calabacin": 1.45,
+   "calabaza": 3.9,
+   "caldo_pescado": 3.65,
+   "caldo_pollo": 1.53,
+   "caldo_verduras": 1.81,
+   "canela": 1.13,
+   "carne_picada_vacuno": 6.54,
+   "cebolla": 2.47,
+   "cebolleta": 1.19,
+   "champinones": 1.98,
+   "cheddar": 2.02,
+   "chile_polvo": 1.13,
+   "chorizo": 5.67,
+   "cilantro": 0.99,
+   "col_rizada": 2.18,
+   "coliflor": 3.35,
+   "comino": 1.13,
+   "contramuslos_pollo": 7.14,
+   "copos_avena": 4.21,
+   "crema_cacahuete": 1.62,
+   "curry": 3.14,
+   "cuscus": 3.51,
+   "ensalada_mezcla": 2.87,
+   "espaguetis": 1.09,
+   "esparragos": 4.56,
+   "espinacas": 1.36,
+   "fideos": 0.97,
+   "fideos_arroz": 4.0,
+   "filete_ternera": 12.82,
+   "fresas": 4.98,
+   "frutos_rojos": 11.6,
+   "gambas": 14.87,
+   "garbanzos": 1.05,
+   "guindilla": 1.13,
+   "guisantes": 0.82,
+   "harina": 2.13,
+   "hierbas_provenzales": 1.09,
+   "hojaldre": 5.99,
+   "huevos": 2.19,
+   "jalapeno": 0.18,
+   "jamon_cocido": 3.97,
+   "jamon_taquitos": 3.08,
+   "judias_verdes": 1.05,
+   "ketchup": 1.81,
+   "kiwi": 0.47,
+   "langostinos": 18.31,
+   "laurel": 2.06,
+   "leche": 3.48,
+   "leche_coco": 2.01,
+   "lechuga": 3.79,
+   "lentejas": 1.4,
+   "levadura_quimica": 2.05,
+   "lima": 0.34,
+   "limon": 0.49,
+   "lomo_cerdo": 5.91,
+   "macarrones": 1.09,
+   "maiz": 0.55,
+   "maiz_congelado": 1.09,
+   "mandarina": 2.58,
+   "mantequilla": 2.07,
+   "manzana": 0.28,
+   "masa_pizza": 1.3,
+   "mayonesa": 3.22,
+   "merluza": 20.05,
+   "miel": 3.16,
+   "mostaza": 1.66,
+   "mozzarella": 3.24,
+   "muffin_ingles": 1.75,
+   "muslos_pollo": 3.23,
+   "naranja": 0.33,
+   "nata_agria": 1.75,
+   "nueces": 6.33,
+   "nuez_moscada": 1.61,
+   "oregano": 1.09,
+   "pan_barra": 1.85,
+   "pan_hamburguesa": 1.65,
+   "pan_integral": 2.15,
+   "pan_pita": 3.42,
+   "pan_rallado": 2.61,
+   "parmesano": 3.09,
+   "pasta_integral": 2.28,
+   "patata": 1.82,
+   "pavo_picado": 4.49,
+   "pechuga_pollo": 9.74,
+   "pepino": 0.82,
+   "pera": 0.42,
+   "perejil": 1.01,
+   "pesto": 2.57,
+   "pimenton": 1.16,
+   "pimienta": 3.89,
+   "pimiento_rojo": 0.96,
+   "pimiento_verde": 0.96,
+   "pimientos_piquillo": 3.22,
+   "placas_lasana": 2.42,
+   "platano": 0.12,
+   "puerro": 2.92,
+   "queso_batido": 3.38,
+   "queso_crema": 1.65,
+   "queso_feta": 3.28,
+   "queso_fresco": 3.08,
+   "queso_rallado": 1.82,
+   "queso_semicurado": 1.94,
+   "quinoa": 2.88,
+   "repollo": 2.28,
+   "requeson": 2.75,
+   "rucula": 2.93,
+   "sal": 0.99,
+   "salchicha_italiana": 3.55,
+   "salchicha_pavo": 3.61,
+   "salmon": 8.82,
+   "salmon_ahumado": 5.22,
+   "salsa_barbacoa": 1.89,
+   "salsa_mexicana": 2.75,
+   "salsa_soja": 1.87,
+   "semillas_chia": 4.29,
+   "sirope_arce": 5.85,
+   "solomillo_cerdo": 4.3,
+   "ternera_guisar": 6.9,
+   "tilapia": 9.75,
+   "tofu": 1.72,
+   "tomate": 2.1,
+   "tomate_cherry": 2.35,
+   "tomate_concentrado": 0.99,
+   "tomate_frito": 2.2,
+   "tomate_triturado": 1.91,
+   "tortillas_maiz": 2.15,
+   "tortillas_trigo": 2.15,
+   "tortitas_arroz": 3.05,
+   "verduras_salteado": 3.36,
+   "vinagre": 3.11,
+   "yogur_griego": 3.42,
+   "yogur_natural": 2.96,
+   "zanahoria": 2.06,
+   "mejillones": 5.85,
+   "calamar": 6.83,
+   "sepia": 7.81,
+   "dorada": 10.18,
+   "sardinas_frescas": 6.1,
+   "sardinas_lata": 1.58,
+   "caballa_lata": 3.64,
+   "bacalao": 6.83,
+   "pavo": 5.61,
+   "pavo_lonchas": 3.97,
+   "carne_picada": 5.61,
+   "costillas_cerdo": 11.23,
+   "conejo": 13.3,
+   "setas": 2.01,
+   "acelgas": 2.43,
+   "remolacha": 2.93,
+   "alcachofas": 3.41,
+   "coles_bruselas": 1.58,
+   "habas": 2.92,
+   "queso_cabra": 2.18,
+   "nata": 2.63,
+   "mermelada": 2.83,
+   "soja_texturizada": 3.93,
+   "pan_sin_gluten": 4.49
+  },
+  "other_us": {
+   "aceite": 9.68,
+   "aceitunas": 2.09,
+   "aguacate": 0.79,
+   "ajo": 2.01,
+   "ajo_polvo": 1.47,
+   "almendras": 7.68,
+   "alubias": 0.92,
+   "alubias_negras": 0.92,
+   "alubias_pintas": 0.92,
+   "alubias_rojas": 0.99,
+   "apio": 1.52,
+   "arandanos": 2.74,
+   "arroz": 1.89,
+   "arroz_integral": 1.98,
+   "atun": 3.27,
+   "azafran": 7.52,
+   "bacon": 3.62,
+   "bebida_avena": 4.2,
+   "bebida_soja": 3.34,
+   "berenjena": 1.29,
+   "boniato": 3.24,
+   "brocoli": 1.65,
+   "cacahuetes": 2.52,
+   "cacao_puro": 5.47,
+   "calabacin": 1.54,
+   "calabaza": 4.12,
+   "caldo_pescado": 3.61,
+   "caldo_pollo": 1.52,
+   "caldo_verduras": 1.69,
+   "canela": 1.44,
+   "carne_picada_vacuno": 7.04,
+   "cebolla": 2.61,
+   "cebolleta": 1.19,
+   "champinones": 2.09,
+   "cheddar": 2.02,
+   "chile_polvo": 1.14,
+   "chorizo": 5.69,
+   "cilantro": 0.99,
+   "col_rizada": 2.18,
+   "coliflor": 3.49,
+   "comino": 2.39,
+   "contramuslos_pollo": 8.22,
+   "copos_avena": 4.39,
+   "crema_cacahuete": 2.11,
+   "curry": 3.14,
+   "cuscus": 3.32,
+   "ensalada_mezcla": 2.99,
+   "espaguetis": 1.08,
+   "esparragos": 4.82,
+   "espinacas": 1.9,
+   "fideos": 0.91,
+   "fideos_arroz": 3.79,
+   "filete_ternera": 12.99,
+   "fresas": 5.14,
+   "frutos_rojos": 11.54,
+   "gambas": 16.14,
+   "garbanzos": 0.99,
+   "guindilla": 1.14,
+   "guisantes": 1.04,
+   "harina": 2.05,
+   "hierbas_provenzales": 1.09,
+   "hojaldre": 5.69,
+   "huevos": 2.08,
+   "jalapeno": 0.18,
+   "jamon_cocido": 3.99,
+   "jamon_taquitos": 3.1,
+   "judias_verdes": 1.09,
+   "ketchup": 1.81,
+   "kiwi": 0.5,
+   "langostinos": 19.07,
+   "laurel": 2.06,
+   "leche": 3.56,
+   "leche_coco": 1.99,
+   "lechuga": 3.95,
+   "lentejas": 1.33,
+   "levadura_quimica": 2.05,
+   "lima": 0.34,
+   "limon": 0.51,
+   "lomo_cerdo": 5.99,
+   "macarrones": 1.05,
+   "maiz": 0.55,
+   "maiz_congelado": 1.09,
+   "mandarina": 2.69,
+   "mantequilla": 1.99,
+   "manzana": 0.29,
+   "masa_pizza": 1.25,
+   "mayonesa": 3.19,
+   "merluza": 20.89,
+   "miel": 3.29,
+   "mostaza": 1.65,
+   "mozzarella": 3.25,
+   "muffin_ingles": 1.75,
+   "muslos_pollo": 3.27,
+   "naranja": 0.34,
+   "nata_agria": 1.75,
+   "nueces": 6.59,
+   "nuez_moscada": 1.61,
+   "oregano": 1.09,
+   "pan_barra": 1.85,
+   "pan_hamburguesa": 1.65,
+   "pan_integral": 2.15,
+   "pan_pita": 3.42,
+   "pan_rallado": 2.61,
+   "parmesano": 3.09,
+   "pasta_integral": 2.19,
+   "patata": 2.11,
+   "pavo_picado": 4.49,
+   "pechuga_pollo": 9.87,
+   "pepino": 0.85,
+   "pera": 0.44,
+   "perejil": 1.05,
+   "pesto": 2.55,
+   "pimenton": 1.16,
+   "pimienta": 3.89,
+   "pimiento_rojo": 1.0,
+   "pimiento_verde": 1.0,
+   "pimientos_piquillo": 3.19,
+   "placas_lasana": 2.33,
+   "platano": 0.13,
+   "puerro": 3.09,
+   "queso_batido": 3.25,
+   "queso_crema": 1.65,
+   "queso_feta": 3.29,
+   "queso_fresco": 3.09,
+   "queso_rallado": 1.83,
+   "queso_semicurado": 1.95,
+   "quinoa": 2.77,
+   "repollo": 2.37,
+   "requeson": 2.75,
+   "rucula": 3.1,
+   "sal": 0.99,
+   "salchicha_italiana": 3.55,
+   "salchicha_pavo": 3.61,
+   "salmon": 8.99,
+   "salmon_ahumado": 5.32,
+   "salsa_barbacoa": 1.89,
+   "salsa_mexicana": 2.75,
+   "salsa_soja": 1.85,
+   "semillas_chia": 4.29,
+   "sirope_arce": 5.85,
+   "solomillo_cerdo": 4.36,
+   "ternera_guisar": 6.99,
+   "tilapia": 9.75,
+   "tofu": 1.65,
+   "tomate": 2.19,
+   "tomate_cherry": 2.45,
+   "tomate_concentrado": 0.99,
+   "tomate_frito": 2.18,
+   "tomate_triturado": 1.89,
+   "tortillas_maiz": 2.15,
+   "tortillas_trigo": 2.15,
+   "tortitas_arroz": 3.18,
+   "verduras_salteado": 3.5,
+   "vinagre": 3.11,
+   "yogur_griego": 3.29,
+   "yogur_natural": 2.85,
+   "zanahoria": 2.15,
+   "mejillones": 6.2,
+   "calamar": 7.24,
+   "sepia": 8.28,
+   "dorada": 10.37,
+   "sardinas_frescas": 6.21,
+   "sardinas_lata": 1.57,
+   "caballa_lata": 3.6,
+   "bacalao": 7.24,
+   "pavo": 5.68,
+   "pavo_lonchas": 3.99,
+   "carne_picada": 5.68,
+   "costillas_cerdo": 11.37,
+   "conejo": 13.47,
+   "setas": 2.09,
+   "acelgas": 2.57,
+   "remolacha": 3.1,
+   "alcachofas": 3.61,
+   "coles_bruselas": 1.65,
+   "habas": 3.1,
+   "queso_cabra": 2.19,
+   "nata": 2.53,
+   "mermelada": 2.95,
+   "soja_texturizada": 4.13,
+   "pan_sin_gluten": 4.49
+  }
+ },
+ "version": "us-2026-12-16-0d8dc30f"
+}
