@@ -148,10 +148,10 @@ input[type=email]::placeholder{color:var(--faint)}
         <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.28-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.69zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.02.61-2.67 1.37-.58.67-1.09 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.28z"/></svg>
         <span><small>Download free on the</small><b>App Store</b></span><span class="go">›</span>
       </a>
-      <button class="btn and" id="btn-and" type="button" aria-haspopup="dialog">
+      <a class="btn and" id="btn-and" href="https://play.google.com/store/apps/details?id=app.hoo.dreams&hl=en" rel="noopener">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#8FD1B1" d="M4.4 2.5 13.6 12l-9.2 9.5c-.3-.2-.5-.6-.5-1V3.5c0-.4.2-.8.5-1z"/><path fill="#7B7FD4" d="m16.7 8.9-3.1 3.1-9.2-9.5c.3-.2.8-.3 1.2-.1l11.1 6.5z"/><path fill="#F3E3A0" d="m16.7 15.1-11.1 6.5c-.4.2-.9.1-1.2-.1l9.2-9.5 3.1 3.1z"/><path fill="#E0727F" d="M20 12c0 .5-.3 1-.7 1.2l-2.6 1.9-3.1-3.1 3.1-3.1 2.6 1.9c.4.2.7.7.7 1.2z"/></svg>
-        <span><small>Android</small><b>Google Play</b></span><span class="pill">Get notified</span>
-      </button>
+        <span><small>Get it on</small><b>Google Play</b></span><span class="go">›</span>
+      </a>
     </div>
     <p class="note">Free to start · 3 dream interpretations a month included</p>
 
@@ -187,28 +187,9 @@ input[type=email]::placeholder{color:var(--faint)}
   </footer>
 </div>
 
-<div class="scrim" id="scrim"></div>
-<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-h" aria-hidden="true">
-  <div class="grab"></div>
-  <button class="x" id="x" type="button" aria-label="Close">×</button>
-  <img class="owl-s" src="img/owl-moon.webp" alt="" width="64" height="66">
-  <div class="ask"><h2 id="sheet-h">Hoo is coming to Android</h2><p>Leave your email and we’ll tell you the day it lands on Google Play. Very soon.</p></div>
-  <form id="form" novalidate>
-    <div class="field">
-      <input type="email" id="email" name="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="you@email.com" required aria-label="Email">
-      <input class="hp" type="text" id="website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <button class="btn submit" id="send" type="submit">Notify me</button>
-    </div>
-    <div class="err" id="err" role="alert"></div>
-    <p class="fine">One email when Hoo launches on Android. No spam, ever. <a href="privacy.html">Privacy</a></p>
-  </form>
-  <div class="done" role="status"><div class="big">🦉</div><h2>You’re on the list!</h2><p>We’ll email you as soon as Hoo is on Google Play. Sweet dreams.</p><p class="ios-tip">Have an iPhone too? Hoo is already on the <a href="https://apps.apple.com/app/id6831326910">App Store</a>.</p></div>
-</div>
 
 <script>
 (function(){
-  var LANG="en", SB="https://bdgvfurazrtfuhogkzkw.supabase.co", KEY="sb_publishable_zYyvQphx_u3AFZoH_yhIMw_Mmm_fjdN";
-  var T={bad:"That email doesn’t look right.",fail:"Something went wrong. Please try again.",sending:"Sending…",btn:"Notify me"};
   var q=new URLSearchParams(location.search), ua=navigator.userAgent||"";
   if(!q.get("lang")){var st=null;try{st=localStorage.getItem("hoo_lang")}catch(e){}if(st==="es"||(!st&&/^es\b/i.test(navigator.language||""))){location.replace("es/"+location.search+location.hash);return}}else{try{localStorage.setItem("hoo_lang",q.get("lang"))}catch(e){}}
   // Screenshot carousel: swipe, drag, arrows, dots, gentle autoplay.
@@ -241,27 +222,10 @@ input[type=email]::placeholder{color:var(--faint)}
   var isAndroid=/Android/i.test(ua);
   // Android visitors: put the Google Play option first.
   if(isAndroid){var c=document.getElementById("ctas");c.insertBefore(document.getElementById("btn-and"),c.firstChild);document.getElementById("btn-and").classList.add("first")}
-  var sheet=document.getElementById("sheet"),scrim=document.getElementById("scrim"),email=document.getElementById("email"),err=document.getElementById("err"),send=document.getElementById("send"),last=null;
-  function open(){last=document.activeElement;sheet.classList.add("on");scrim.classList.add("on");sheet.setAttribute("aria-hidden","false");document.body.style.overflow="hidden";setTimeout(function(){if(!sheet.classList.contains("ok"))email.focus()},350)}
-  function close(){sheet.classList.remove("on");scrim.classList.remove("on");sheet.setAttribute("aria-hidden","true");document.body.style.overflow="";if(last)last.focus()}
-  document.getElementById("btn-and").addEventListener("click",open);
-  document.getElementById("x").addEventListener("click",close);
-  scrim.addEventListener("click",close);
-  document.addEventListener("keydown",function(e){if(e.key==="Escape")close()});
-  if(q.get("android")!==null||location.hash==="#android")setTimeout(open,300);
-  try{if(localStorage.getItem("hoo_waitlist"))sheet.classList.add("ok")}catch(e){}
-  document.getElementById("form").addEventListener("submit",function(e){
-    e.preventDefault();err.textContent="";
-    var v=email.value.trim();
-    if(document.getElementById("website").value)return;
-    if(!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(v)){err.textContent=T.bad;email.focus();return}
-    send.disabled=true;send.textContent=T.sending;
-    fetch(SB+"/rest/v1/rpc/join_waitlist",{method:"POST",headers:{"content-type":"application/json",apikey:KEY,authorization:"Bearer "+KEY},body:JSON.stringify({p_email:v,p_lang:LANG,p_platform:"android",p_source:src})})
-      .then(function(r){if(!r.ok)return r.text().then(function(t){throw new Error(/invalid email/.test(t)?"bad":"fail")});
-        sheet.classList.add("ok");try{localStorage.setItem("hoo_waitlist","1")}catch(e){}})
-      .catch(function(x){err.textContent=x&&x.message==="bad"?T.bad:T.fail})
-      .then(function(){send.disabled=false;send.textContent=T.btn});
-  });
+  // Tag the Google Play link with the source network (shows up in Play Console acquisition).
+  var and=document.getElementById("btn-and");
+  and.href+="&referrer="+encodeURIComponent("utm_source="+src+"&utm_medium=landing");
+  if(q.get("android")!==null||location.hash==="#android")location.href=and.href;
 })();
 </script>
 </body>
